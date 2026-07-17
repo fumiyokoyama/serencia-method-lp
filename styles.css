@@ -300,13 +300,25 @@ h3 {
 }
 
 .method-card {
-  min-height: 330px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 28px;
+  min-height: 430px;
+  display: grid;
+  grid-template-rows: minmax(210px, 1fr) auto;
+  overflow: hidden;
+  padding: 0;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(255, 255, 255, 0.045);
+}
+
+.method-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 230px;
+  object-fit: cover;
+  filter: saturate(0.86) contrast(0.96) brightness(0.82);
+}
+
+.method-card-body {
+  padding: 26px;
 }
 
 .method-card span,
@@ -477,7 +489,7 @@ h3 {
   }
 
   .method-card {
-    min-height: 240px;
+    min-height: 0;
   }
 }
 
